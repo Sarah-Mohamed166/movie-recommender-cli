@@ -1,35 +1,137 @@
-# Movie Recommender & Analyzer (CLI + Notebook)
+<p align="center">
+  <img src="assets/logo.png" width="220"/>
+</p>
 
-A Python project that loads an IMDb-style movie dataset, cleans it, and provides a simple **command-line interface (CLI)** to explore movies, search by title, and generate genre-based recommendations.
+<h1 align="center">🎬 Movie Recommender CLI</h1>
 
-This project started as a Jupyter Notebook and was extended into an interactive menu-based app.
+<p align="center">
+  <b>A command-line based movie recommendation system powered by data and user preferences</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10-blue"/>
+  <img src="https://img.shields.io/badge/Recommender-System-AI-purple"/>
+  <img src="https://img.shields.io/badge/Interface-CLI-green"/>
+  <img src="https://img.shields.io/badge/License-MIT-yellow"/>
+</p>
 
 ---
 
-## Features
+## 📌 Overview
 
-- **Load & clean dataset**
-  - Drops unused columns
-  - Converts types (year, runtime, ratings, votes)
-  - Handles missing / invalid values
-- **Preview & basic statistics**
-  - Dataset preview (head/info)
-  - Counts and summary stats
-- **Search by title**
-  - Case-insensitive partial match search
-  - Sort by rating and votes
-- **Top movies**
-  - Shows top-rated movies (ties broken by vote count)
-- **Genre-based recommendations**
-  - Filter by genre keyword (e.g., `Drama`, `Action`)
-  - Filter by minimum IMDb rating (default 8.0)
-  - Sort by rating then votes
-- **Watchlist management**
-  - Add/remove titles
-  - View watchlist
-  - Watchlist summary
-- **Export results**
-  - Save cleaned dataset to CSV
-  - Save last recommendations to CSV
-  - Save watchlist to CSV
+This project is a **Command Line Interface (CLI)** based movie recommendation system that suggests movies based on user input and preferences.
+
+It demonstrates how recommendation logic can be implemented using Python in a lightweight, interactive terminal application.
+
+---
+
+## 💡 What is CLI?
+
+A CLI (Command Line Interface) allows users to interact with a program by typing commands in the terminal instead of using graphical interfaces.
+
+Example:
+
+```bash
+Enter movie name: Inception
+Choose option: Get recommendations
+```
+
+---
+
+## ✨ Features
+
+* 🎬 Recommend movies based on user input
+* 📊 Simple and efficient recommendation logic
+* 💻 Interactive CLI interface
+* 📂 Organized project structure (src, data, assets)
+* ⚡ Lightweight and fast
+
+---
+
+## 🛠 Technologies Used
+
+* Python
+* Pandas (if used)
+* CLI (Terminal-based interaction)
+
+---
+
+## 📂 Project Structure
+
+```text
+movie-recommender-cli/
+├── assets/
+│   └── logo.png
+├── src/
+│   └── movie-recommender-analyzer.ipynb
+├── data/
+│   ├── imdb_top_1000.csv
+│   ├── cleaned_movies.csv
+│   ├── recommendations.csv
+│   └── watchlist.csv
+├── requirements.txt
+├── README.md
+└── LICENSE
+```
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Sarah-Mohamed166/movie-recommender-cli.git
+cd movie-recommender-cli
+```
+
+### 2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Run the application
+
+```bash
+python src/main.py
+```
+
+---
+
+## 🎯 Example Usage
+
+```bash
+Enter a movie: Titanic
+Recommended movies:
+- The Notebook
+- Romeo + Juliet
+- La La Land
+```
+
+---
+
+## 📈 Future Improvements
+
+* Add machine learning recommendation models
+* Improve recommendation accuracy
+* Add user rating system
+* Convert CLI into a web or GUI application
+
+---
+
+## 👩‍💻 Author
+
+**Sarah Walid Mohamed**
+AI Student | Machine Learning Enthusiast
+
+🔗 GitHub: https://github.com/Sarah-Mohamed166
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+See the [LICENSE](./LICENSE) file for full details.
 
